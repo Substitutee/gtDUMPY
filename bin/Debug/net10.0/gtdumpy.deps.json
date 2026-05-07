@@ -1,0 +1,57 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "gtdumpy/1.0.0": {
+        "dependencies": {
+          "NativeSharp-lib": "3.0.0.1",
+          "dnlib": "4.5.0"
+        },
+        "runtime": {
+          "gtdumpy.dll": {}
+        }
+      },
+      "dnlib/4.5.0": {
+        "runtime": {
+          "lib/net6.0/dnlib.dll": {
+            "assemblyVersion": "4.5.0.0",
+            "fileVersion": "4.5.0.0"
+          }
+        }
+      },
+      "NativeSharp-lib/3.0.0.1": {
+        "runtime": {
+          "lib/netstandard1.3/NativeSharp.dll": {
+            "assemblyVersion": "3.0.0.1",
+            "fileVersion": "3.0.0.1"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "gtdumpy/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "dnlib/4.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-YkwstIbjyiJ12uGIAN8oSmImgVFkPHit7MJXPHvJqeKV1DMNqxZWszjHfykgiSs4Y/XmjnZts7pI2/AYme5/uA==",
+      "path": "dnlib/4.5.0",
+      "hashPath": "dnlib.4.5.0.nupkg.sha512"
+    },
+    "NativeSharp-lib/3.0.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-PuQ4DnluNJEM7oDETiiIZYtTppF+I997OngohDujnZWNvF3Y93H2yT8WIotBiPJtN7KBiMhfm3M1d+ndLd6jCA==",
+      "path": "nativesharp-lib/3.0.0.1",
+      "hashPath": "nativesharp-lib.3.0.0.1.nupkg.sha512"
+    }
+  }
+}
